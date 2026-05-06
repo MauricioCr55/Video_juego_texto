@@ -26,7 +26,7 @@ def start_game():
 
             decision3 = input("¿Qué haces? ¿AGARRAS los Mangos , SIGUES el río  o CRUZAS el río ? > ").lower()
 
-            if decision3 == "AGARRAS":
+            if decision3 == "agarras":
                 # --- NIVEL 4 ---
                 print(
                     "\n Agarras los Mangos. Son Sabrosos y te dan energía. Sigues adelante y encuentras un campamento abandonado.\n")
